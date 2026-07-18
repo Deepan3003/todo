@@ -1,0 +1,12 @@
+{
+  "name": "simple-todo-app",
+  "version": "1.0.0",
+  "description": "Beginner-friendly todo app with frontend and backend",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
